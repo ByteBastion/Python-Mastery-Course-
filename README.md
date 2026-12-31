@@ -135,7 +135,7 @@ Python-Programming-Notes/
 ## 🖥️ Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,vscode,git,github" alt="Technologies used"/>
+  <img src="https://skillicons.dev/icons?i=python,anaconda,git,github" alt="Python, Anaconda, Git and GitHub"/>
 </p>
 
 | Technology | Purpose |
