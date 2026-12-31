@@ -7,7 +7,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Programming-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Notes-Personal%20Documentation-00A98F?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Learning-CampusX-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Learning%20%26%20Revision-success?style=for-the-badge" />
 </p>
 
