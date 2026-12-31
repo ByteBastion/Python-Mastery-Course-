@@ -19,29 +19,17 @@
 
 ## 📌 About This Repository
 
-This repository contains my personal Python programming notes, created by following the **100 Days of Python Programming** playlist by CampusX.
+This repository contains my personal Python programming notes. 
 
-The primary objective is to document every concept I learn, organize explanations, understand programming fundamentals, and build a strong foundation for advanced computer science topics.
+The primary objective is to document every concept I learn, organize explanations, understand programming fundamentals, and build a strong foundation. 
 
-> These notes are based exclusively on the YouTube playlist linked below. They represent my personal learning documentation and understanding of the concepts.
-
-## 🎓 Learning Resource
-
-<p align="center">
-  <a href="https://www.youtube.com/playlist?list=PLKnIA16_Rmvb1RYR-iTA_hzckhdONtSW4">
-    <img src="https://img.shields.io/badge/YouTube-Watch%20CampusX%20Playlist-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-</p>
-
-**Course:** 100 Days of Python Programming  
-**Platform:** YouTube  
-**Creator:** CampusX
+> These notes represent my personal learning documentation and understanding of the concepts.
 
 ---
 
 ## 🏗️ Learning Architecture
 
-The repository follows a concept-driven learning structure, moving from foundational Python concepts towards programming logic and core data structures.
+The repository follows a concept-driven learning structure, moving from foundational Python concepts towards programming logic.
 
 ```mermaid
 flowchart TD
@@ -143,7 +131,7 @@ Python-Programming-Notes/
 - Develop logical thinking through programming.
 - Understand Python's built-in data structures.
 - Improve problem-solving and coding abilities.
-- Prepare a foundation for Data Structures and Algorithms, Machine Learning, and Artificial Intelligence.
+- Prepare a foundation for Machine Learning and Artificial Intelligence.
 
 ## 🖥️ Technology Stack
 
@@ -154,7 +142,7 @@ Python-Programming-Notes/
 | Technology | Purpose |
 |---|---|
 | Python | Programming language |
-| VS Code / Python IDE | Writing and executing code |
+| Anaconda [Jupyter Notebook]  | Writing and executing code |
 | Git | Version control |
 | GitHub | Documentation and repository hosting |
 
@@ -186,28 +174,17 @@ python filename.py
 
 My learning process follows four simple steps:
 
-1. **Learn:** Understand the concept through the CampusX playlist.
+1. **Learn:** Understand the concept.
 2. **Document:** Write structured notes in my own words.
 3. **Practice:** Implement concepts using Python.
 4. **Revise:** Revisit the notes and strengthen my understanding.
 
 ---
 
-## 🙌 Acknowledgements
-
-Special thanks to **CampusX** and its instructor, Nitish Singh, for providing the educational content that supports this learning journey.
-
-Original playlist:
-
-[100 Days of Python Programming – CampusX](https://www.youtube.com/playlist?list=PLKnIA16_Rmvb1RYR-iTA_hzckhdONtSW4)
-
----
 
 ## 📜 Disclaimer
 
-This repository is an independent educational project containing personal notes created while studying the referenced playlist.
-
-All original video content belongs to its respective creator. This repository is not an official CampusX repository and is not affiliated with CampusX.
+This repository is an independent educational project containing personal notes.
 
 ---
 
